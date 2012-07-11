@@ -1,5 +1,7 @@
 # OAUTH 2 WITH YOUTUBE_IT GEM
 
+[YouTube Api OAUTH 2 Documentation](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2)
+
 If you want to use youtube_it with OAUTH2 first you need to create a new project here
 
 [https://code.google.com/apis/console](https://code.google.com/apis/console)
@@ -11,7 +13,7 @@ client_id
 client_secret
 ```
 
-then go to this url for get the token
+then you have to go to this url for get the token
 
 _* this is for Server-side web applications, you can see more_ [here](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2)
 
@@ -50,13 +52,14 @@ and this ruby code returns
 
 ```hash
 {
-  "access_token" : "ya29.AHES6ZTP8g95USDgBDOTW9ePI4OSJdAaD66po3Fzu_m7rTXKOSN83r7_",
+  "access_token" : "ya29.AHES6ZTtm7SuokEB-RGtbBty9IIlNiP9-eNMMQKtXdMP3sfjL1Fc",
   "token_type" : "Bearer",
-  "expires_in" : 3600
+  "expires_in" : 3600,
+  "refresh_token" : "1/HKSmLFXzqP0leUihZp2xUt3-5wkU7Gmu2Os_eBnzw74"
 }
 ```
 
-then you just need initialize the client youtube it
+then you just need initialize the client youtube_it
 
 ```youtubeit
 client = YouTubeIt::OAuth2Client.new(client_access_token: "your access token", client_id: "client id app", client_secret: "client secret app", dev_key: "dev key")
