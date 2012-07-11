@@ -9,4 +9,4 @@ Here is the basic information to get started: [Getting Started](https://github.c
 
 ### How To's
 
-* [How To: Use OAUTH 2]((https://github.com/kylejginavan/youtube_it/wiki/How-To:-Use-OAuth-2)
+* [How To: Use OAUTH 2]((https://github.com/kylejginavan/youtube_it/wiki/How-To:Use-OAuth-2)
