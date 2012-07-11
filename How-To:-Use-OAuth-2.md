@@ -8,7 +8,7 @@ after register your app you need to get the following data
 
 ```
 client_id
-secret_key
+client_secret
 ```
 
 then go to this url for get the token
