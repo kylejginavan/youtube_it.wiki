@@ -1,7 +1,5 @@
 # OAUTH 2 WITH YOUTUBE_IT GEM
 
-[YouTube Api OAUTH 2 Documentation](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2)
-
 If you want to use youtube_it with OAUTH2 first you need to create a new project here
 
 [https://code.google.com/apis/console](https://code.google.com/apis/console)
@@ -64,3 +62,6 @@ then you just need initialize the client youtube_it
 ```youtubeit
 client = YouTubeIt::OAuth2Client.new(client_access_token: "your access token", client_id: "client id app", client_secret: "client secret app", dev_key: "dev key")
 ```
+
+
+[* YouTube Api OAUTH 2 Documentation](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2)
