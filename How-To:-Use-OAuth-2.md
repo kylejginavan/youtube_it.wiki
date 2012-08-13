@@ -5,7 +5,7 @@ If you want to use youtube_it with OAUTH2 first you need to create a new project
 [https://code.google.com/apis/console](https://code.google.com/apis/console)
 
 after register your app you need to get the following data
-[steps for resgiter app](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2#OAuth2_Register)
+[steps for register app](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2#OAuth2_Register)
 
 ```
 client_id
