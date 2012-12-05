@@ -24,7 +24,7 @@ Alas, no success. I also tried inserting is as an explicit option in the update 
                   :location => '',
                   :keywords => [] }.merge(options)`
 
-If anyone has any pointers on a proper approach, I would much appreciate it! Otherwise, if the best option is to geocode a location and then pass in the lat/long, let me know. I see that those options are already supported in this gem.
+If anyone has any pointers on a proper approach, I would much appreciate it! Otherwise, if the best option is to geocode a location and then pass in the lat/long, let me know by updating this page. I see that those options are already supported in this gem.
 
 ### DEMO
  Here you can found a demo for see how works the gem, the code is available too: [DEMO] (http://youtube-it.heroku.com)
