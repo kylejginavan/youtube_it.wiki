@@ -44,7 +44,7 @@ require 'faraday'
  'redirect_uri' => "your redirect url",
  'grant_type' => 'authorization_code'}
 
- puts results.body.inspect
+ puts result.body.inspect
 ```
  
 and this ruby code returns
