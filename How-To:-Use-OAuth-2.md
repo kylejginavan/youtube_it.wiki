@@ -15,6 +15,7 @@ client_secret
 then you have to go to this url for get the token
 
 _* this is for Server-side web applications, you can see more_ [here](https://developers.google.com/youtube/2.0/developers_guide_protocol_oauth2)
+
 _* this link is currently (Feb 2017) producing an error, due to the deprecation of gdata. Not sure what the fix is...
 
 ```link
